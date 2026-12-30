@@ -1,0 +1,9 @@
+__pycache__/
+*.egg-info/
+.ruff_cache/
+.venv/
+build/
+dist/
+*.html
+*.zip
+*.whl

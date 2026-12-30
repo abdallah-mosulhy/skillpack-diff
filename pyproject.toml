@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "skillpack-diff"
+version = "1.0.0"
+description = "Compare files reachable from SKILL.md with an installed directory or ZIP"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+dependencies = ["markdown-it-py>=3,<5"]
+authors = [{name = "Abdallah Mosulhy"}]
+keywords = ["agent-skills", "markdown", "packaging", "zip", "diff"]
+
+[project.urls]
+Repository = "https://github.com/abdallah-mosulhy/skillpack-diff"
+Issues = "https://github.com/abdallah-mosulhy/skillpack-diff/issues"
+
+[project.scripts]
+skillpack-diff = "skillpack_diff:main"
+
+[tool.setuptools]
+py-modules = ["skillpack_diff", "skillpack_report"]
