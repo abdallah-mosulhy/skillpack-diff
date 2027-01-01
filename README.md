@@ -1,8 +1,12 @@
-# Skillpack Diff
+# Skillpack Diff · Agent Skill ZIP and installation checks
 
 **Did your agent skill survive installation?** Compare the files linked from `SKILL.md` with the actual contents of a ZIP or installed directory. See how a missing page can leave an otherwise intact file unreachable.
 
+[**Try the browser example ↗**](https://abdallah-mosulhy.github.io/kitfold-html/examples.html#skillpack-diff) · [Downloads](https://github.com/abdallah-mosulhy/skillpack-diff/releases/latest) · No sign-in
+
 [العربية](README_AR.md) · [Download a sample HTML report](https://github.com/abdallah-mosulhy/skillpack-diff/releases/latest/download/sample-report.html) · [Install from the release](https://github.com/abdallah-mosulhy/skillpack-diff/releases/latest)
+
+[![SKILL.md > plan.md → Remove proofs.md → CSV unreachable](walkthrough.gif)](https://abdallah-mosulhy.github.io/kitfold-html/examples.html#skillpack-diff)
 
 ```text
 Source                                  Installed
@@ -88,3 +92,8 @@ python -m unittest
 The tests include 60 seeded cyclic graphs compared with an independent shortest-path calculation, ZIP fixtures, multiple routes and report rendering.
 
 [MIT license](LICENSE) · [Agent Skills specification](https://agentskills.io/specification)
+
+## Related tools
+
+- [Skill Eval Rescue](https://github.com/abdallah-mosulhy/skill-eval-rescue) — Catch missed skill requests and regressions hidden by averages.
+- [Marketing Skills Literals](https://github.com/abdallah-mosulhy/marketingskills-literals) — Protect dollar amounts in skill instructions during packaging.
